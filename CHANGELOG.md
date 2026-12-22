@@ -26,6 +26,8 @@ Change log format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 ## [Unreleased]
 
+- GitHub Actions 依赖固定到完整提交 SHA，保留版本注释，便于核对更新。
+
 ### Added
 
 - Added the fork-local statistics CRDT module and synchronization protocol used by Desktop, Mobile and Mineradio clients.
